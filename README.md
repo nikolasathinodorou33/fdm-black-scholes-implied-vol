@@ -39,6 +39,10 @@ Tested with Python 3.9 and the library versions in `requirements.txt`.
 
 Open `fdm_black_scholes_implied_vol.ipynb` in Jupyter, VS Code or Google Colab and run all cells. For live option prices, run during US market hours (14:30–21:00 UK time). Results in the report reflect a snapshot from 1 October 2026. That snapshot of option prices was not saved, so running the live-data cells today downloads current prices and gives different market numbers. Part 1 (the pricer, its validation, convergence and Greeks) uses no live data and reproduces exactly.
 
+## Use of AI
+
+For my extension of the project, comparing model and S&P 500 option prices through implied volatility, I used an AI assistant (Claude, by Anthropic), mainly to help write the code. The analysis choices and conclusions are mine, and I can explain each method.
+
 ## Repository contents
 
 - `fdm_black_scholes_implied_vol.ipynb`: the full notebook, with outputs
